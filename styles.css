@@ -644,6 +644,8 @@ nav.nav-main a:hover { color: var(--ink); }
   grid-template-columns: repeat(4, 1fr);
   gap: 0;
   border-top: 1px solid var(--rule-light);
+  list-style: none;
+  padding: 0;
 }
 .step {
   padding: 28px 24px 32px 0;
@@ -865,7 +867,7 @@ nav.nav-main a:hover { color: var(--ink); }
 .credentials {
   padding: 120px 0 80px;
 }
-.credentials .cred-grid {
+.cred-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
