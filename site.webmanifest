@@ -1,0 +1,26 @@
+{
+  "name": "G&H WaterCure",
+  "short_name": "WaterCure",
+  "description": "Independent Legionella Risk Assessor & Domestic EPC Assessor in Leeds, UK.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F2ECDF",
+  "theme_color": "#0E1A18",
+  "lang": "en-GB",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
